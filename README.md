@@ -1,9 +1,10 @@
-# omx-vla
+# robonex_lerobot
 
 [![LeRobot](https://img.shields.io/badge/LeRobot-HuggingFace-FFD21E?logo=github&logoColor=black)](https://github.com/huggingface/lerobot)
 [![LeIsaac](https://img.shields.io/badge/LeIsaac-LightwheelAI-4A90D9?logo=github&logoColor=white)](https://github.com/LightwheelAI/leisaac)
 
-Monorepo combining [LeRobot](https://github.com/huggingface/lerobot) and [LeIsaac](https://github.com/LightwheelAI/leisaac) for training and evaluating robot manipulation policies in Isaac Sim and on the real ROBOTIS OMX-AI arm, with the goal of sim-to-real transfer.
+Monorepo combining [LeRobot](https://github.com/huggingface/lerobot) and [LeIsaac](https://github.com/LightwheelAI/leisaac) for training and evaluating robot manipulation policies in Isaac Sim and on real robots, with the goal of sim-to-real transfer.
+Each robot has its own folder under `real/` and `sim/`; the first is the ROBOTIS OMX-AI arm (`real/omx/`, `sim/omx/`).
 
 
 ## Projects
