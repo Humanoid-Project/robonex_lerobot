@@ -30,7 +30,7 @@ Tasks:
 
 ## License
 
-The code in this repository outside `lerobot/`, `leisaac/` and `sim/omx/description/` (`real/`, `sim/`, `tasks/`, root files) is licensed under the Apache License 2.0 — see [`LICENSE`](LICENSE).
+The code in this repository outside `lerobot/`, `leisaac/` and `sim/omx/description/` (`real/`, `sim/`, `tasks/`, root files) is licensed under the Apache License 2.0 — see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE).
 
 `lerobot/`, `leisaac/` and `sim/omx/description/` are third-party code under the Apache License 2.0, each with its own `LICENSE` file.
 Versions, copyright holders, files under other licenses (MIT, BSD-3-Clause) and what is left out of this repository are listed in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).

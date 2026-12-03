@@ -1,0 +1,10 @@
+RoboNex LeRobot
+Copyright 2026 RoboNex
+
+This product includes software developed by RoboNex (https://github.com/Humanoid-Project), licensed under the Apache
+License 2.0. The full text is in LICENSE.
+
+It redistributes third-party code (LeRobot, LeIsaac, the ROBOTIS OMX-F description) under their own licences; versions,
+copyright holders and licences are listed in THIRD_PARTY_NOTICES.md.
+
+The RoboNex name and logo are not licensed under the Apache License.
