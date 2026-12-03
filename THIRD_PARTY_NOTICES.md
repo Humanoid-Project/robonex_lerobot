@@ -36,6 +36,8 @@ copyright and license headers in its source files.
 - Not redistributed here: `docs/`, `.github/`, `.vscode/`, `scripts/tutorials/`, and robot/scene assets under
   `assets/` (downloaded separately; they carry their own licenses).
 - Modifications: `leisaac/.gitignore` — removed the `!.vscode` exception (marked at the top of the file).
+  `leisaac/source/leisaac/pyproject.toml` — `lerobot-async` pins `protobuf==6.33.5` instead of `6.32.0` (security fix;
+  marked at the top of the file).
 
 ## ROBOTIS open_manipulator (OMX-F description)
 
